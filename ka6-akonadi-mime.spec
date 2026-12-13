@@ -1,19 +1,19 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.29.0
 %define		qtver		5.15.2
 %define		kaname		akonadi-mime
 Summary:	Akonadi Mime
 Summary(pl.UTF-8):	Akonadi Mime
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	75491afeaa799d9ca87f976f347ce574
+# Source0-md5:	fc4730e17993d2bd7bcffd6edc648355
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -100,8 +100,8 @@ rm -rf $RPM_BUILD_ROOT
 
 %files -f %{kaname}.lang
 %defattr(644,root,root,755)
-%{_libdir}/libKPim6AkonadiMime.so.*.*
-%ghost %{_libdir}/libKPim6AkonadiMime.so.6
+%{_libdir}/libKPim6AkonadiMime.so.*.*.*
+%ghost %{_libdir}/libKPim6AkonadiMime.so.6.9
 %{_libdir}/qt6/plugins/akonadi_serializer_mail.so
 %dir %{_libdir}/qt6/qml/org/kde/akonadi/mime
 %{_libdir}/qt6/qml/org/kde/akonadi/mime/akonadi_mime_quick_plugin.qmltypes
